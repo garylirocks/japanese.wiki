@@ -129,6 +129,12 @@
 
 ## Requests
 
+| Form                     | Politeness        | Scenarios                                                 |
+| ------------------------ | ----------------- | --------------------------------------------------------- |
+| ます形　＋　なさい       | polite but strict | parent to child, teacher to student, superior to inferior |
+| [ない]て形　＋　ください | polite            |                                                           |
+
+
 I ask your favor
 
 |                            | Context                   |
