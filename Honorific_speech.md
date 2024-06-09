@@ -162,9 +162,9 @@ Eat
 
 **Levels of politeness**
 
-| plain      | plain formal   | polite       | polite formal      | very polite formal   |
-| ---------- | -------------- | ------------ | ------------------ | -------------------- |
-| これは本だ | これは本である | これは本です | これは本であります | これは本でございます |
+| plain         | plain formal      | polite          | polite formal         | very polite formal      |
+| ------------- | ----------------- | --------------- | --------------------- | ----------------------- |
+| これ は 本 だ | これ は 本 である | これ は 本 です | これ は 本 であります | これ は 本 でございます |
 
 For each politeness level there are **two respectful forms**
 
