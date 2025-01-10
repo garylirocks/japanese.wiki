@@ -70,7 +70,7 @@
     - どういたしまして (you're welcome)
     - いただきます
 - 如果没有相对的谦让动词，可以使用 **お／ご + ます形 + する／いたす**
-  - 持つ ➞ お 持ち します
+  - 持つます ➞ **お** 持ち **します**
   - Set phrases
     - お　待たせ　しました (sorry to have kept you waiting)
     - お　願い　します (please [do this])
